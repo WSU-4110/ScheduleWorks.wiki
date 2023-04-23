@@ -1,3 +1,4 @@
+# About ScheduleWorks
 ScheduleWorks is a desktop application that can build a class schedule based on a user's DegreeWorks account
 
 # Sprint Plans
@@ -20,3 +21,7 @@ ScheduleWorks is a desktop application that can build a class schedule based on 
 * Begin final testing on ScheduleWorks version 3
 * Finalize user interface
 * Release ScheduleWorks version 3
+
+# Scrum Meeting Minutes
+
+# Sprint Retrospective Meeting Minutes
