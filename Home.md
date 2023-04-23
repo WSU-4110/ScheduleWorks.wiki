@@ -1,1 +1,1 @@
-Welcome to the ScheduleWorks wiki!
+ScheduleWorks is a desktop application that can build a class schedule based on a user's DegreeWorks account
